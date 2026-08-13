@@ -8,14 +8,14 @@ public class Sistema {
 
         Carro carro = new Carro();
 
-        carro.modelo = "Fusca";
-        carro.cor = "Azul";
-
+        carro.setModelo("Fusca");
+        carro.setCor("Azul");
+        carro.setVelocidade(-500);
         carro.buzinar();
 
         Carro carro2 = new Carro();
-        carro2.modelo = "Gol";
-        carro2.cor = "Branco";
+        carro2.setModelo("Gol");
+        carro2.setCor("Vermelho");
 
         carro2.buzinar();
     }
